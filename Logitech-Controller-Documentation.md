@@ -12,8 +12,8 @@ Logitech Button Mappings
 ========================
 
 ```
-Button Y - Toggles flipped modes
-Button B - Toggles "static mode"
+Button Y - Toggles "flipped" mode
+Button B - Toggles "static" mode
 Button A - Play a happy beep
 Button X - Play a sad beep
 Left Joystick Click - Volume Down
